@@ -16,4 +16,4 @@ In HED, tags can be grouped together to indicate that they modify each other and
 <img src="tag-group.gif" style="zoom:70%;" />
 
 
-Once done with their annotation, users can then copy the HED string and paste it into an intended location (e.g., an **event design** file table), or save the HED annotation as a JSON dictionary file. Click **Done > Save to file** and give a name to your json file; then select where you want to save it. You're done! See the HED wiki for more information about HED tagging.
+Once done with their annotation, users can then copy the HED string and paste it into an intended location (e.g., an **event design** file table), or can save the HED annotation as a JSON dictionary file. Click **Done > Save to file** and give a name to your json file; then select where you want to save it. You're done! See the HED wiki for more information about HED tagging.
