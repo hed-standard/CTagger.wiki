@@ -6,7 +6,7 @@ When the user types into the tag editor in CTagger, the character sequence is co
 
 <img src="search.gif" style="zoom:70%;" />
 
-The user can also open up the HED schema itself to browse for an appropriate tag in a more exploratory way, expanding the hierarchical structure of the schema at any point of interest. Clicking on **Show HED schema** button brings up the schema display, in which any schema node that contains children is expandable/collapsible. Clicking on a node will add its short-form tag to the current annotation. For nodes that take values, clicking on the **#** underneath the node will add the node name, followed by a forward-slash (**/**) to the annotation. the user will then type in the value for that node. 
+The user can also open up the HED schema itself to browse for an appropriate tag in a more exploratory way, expanding the hierarchical structure of the schema at any point of interest. Clicking on the **Show HED schema** button brings up the schema display, in which any schema node that contains children is expandable/collapsible. Clicking on a node will add its short-form tag to the current annotation. For nodes that take values, clicking on the **#** underneath the node will add the node name, followed by a forward-slash (**/**) to the annotation. the user will then type in the value for that node. 
 
 <img src="show-schema.gif" style="zoom:70%;" />
 
