@@ -14,7 +14,6 @@ If **Import BIDS event dictionary** is selected, users will be prompted to selec
 
 ![image-20210402162703964](events-tsv-categorical-fields.png)
 
-<center>Example of the interface to select categorical fields after importing an <i>events.tsv</i> file. Here <i>trial_type</i> and <i>value</i> are selected. Their unique categorical values will be extracted automatically by CTagger</center>
 
 Once importing is finished, users will see the main CTagger tagging interface. Users can toggle between different fields using the **Tagging field** dropdown. For non-categorical fields, the left panel will contain a single item **HED** to which the HED string containing the # symbol will be associated as explained above. For categorical fields, the **Field levels** panel on the left will contains a list of the categorical values of the field. Users can choose any item on the list to start tagging. Users specify HED tags on the right panel. CTagger will associated the HED string formed in the right panel with the list item selected in the left panel. It is important that an item is selected from the **Field levels** list, otherwise the HED string formed will not be saved. 
 
