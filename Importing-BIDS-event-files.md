@@ -12,13 +12,13 @@ CTagger currently supports the *events.json* form of annotation. We might add th
 
 If **Import BIDS event dictionary** is selected, users will be prompted to select an *events.json* file. Any field (corresponding to event column) with the key "Levels" will be interpreted as having categorical column, and each of the sub levels will be considered as the categorical values of the field. All other fields will be considered as having continuous values. If users import an *events.tsv* file via **Import BIDS event spreadsheet**, CTagger will ask users to specify categorical fields. Unique categorical values of these fields will then be automatically extracted from the file.
 
-![image-20210402162703964](/Users/dtyoung/Documents/HED/CTagger.wiki/events-tsv-categorical-fields.png)
+![image-20210402162703964](events-tsv-categorical-fields.png)
 
 <center>Example of the interface to select categorical fields after importing an <i>events.tsv</i> file. Here <i>trial_type</i> and <i>value</i> are selected. Their unique categorical values will be extracted automatically by CTagger</center>
 
 Once importing is finished, users will see the main CTagger tagging interface. Users can toggle between different fields using the **Tagging field** dropdown. For non-categorical fields, the left panel will contain a single item **HED** to which the HED string containing the # symbol will be associated as explained above. For categorical fields, the **Field levels** panel on the left will contains a list of the categorical values of the field. Users can choose any item on the list to start tagging. Users specify HED tags on the right panel. CTagger will associated the HED string formed in the right panel with the list item selected in the left panel. It is important that an item is selected from the **Field levels** list, otherwise the HED string formed will not be saved. 
 
-![image-20210402164611291](/Users/dtyoung/Documents/HED/CTagger.wiki/tagging-interface.png)
+![image-20210402164611291](tagging-interface.png)
 
 You are now ready to start tagging. Check out the [HED Annotation with CTagger](https://github.com/hed-standard/CTagger/wiki/HED-Annotation-with-CTagger) tutorial to see how CTagger can help you quickly form your HED annotations.
 
