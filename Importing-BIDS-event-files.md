@@ -1,11 +1,11 @@
-# Importing BIDS event files
-
+## HED and BIDS
 EEG event files are often organized in a format similar to a spreadsheet in which one column contains the event triggers and other columns contain modifying information about those events. An experiment often times has the same sets of events and thus metadata about experiment events, including their HED annotations, can be specified all in one place and only once. The Brain Imaging Data Structure (BIDS) format has become the *de facto* standard for sharing raw neuroimaging data and as such, HED is fully integrated with BIDS and data authors are highly recommended to organize and add HED annotation to their data in BIDS format. 
 
 In BIDS, the event spreadsheets are stored in *events.tsv* files and metadata about event columns are specified in JSON objects of the *events.json* file. HED annotations can be added to both *events.tsv* (via the **HED** column) and *events.json* (by putting HED tags under the **HED** key of the JSON object). HED annotations should only be added to *events.tsv* if there are event-specific HED tags or the HED tags are inserted automatically by presentation software. We recommend adding HED annotations to events.json especially when the event sets are common across the experiment, which is often the case. 
 
 BIDS supports HED annotation in *events.json* for two types of event columns (also called fields): those with categorical values and those with numerical/continuous values. Categorical column annotations include a separate HED annotation for each category in the JSON sidecar. Value column annotations use a single HED string with a hash symbol (#) placeholder to annotate each column. When the complete annotation for an event is assembled, tools replace the hash symbol with the value in the respective column.
 
+## Import BIDS event files to CTagger
 CTagger currently supports the *events.json* form of annotation. We might add the ability to insert HED tags directly to *events.tsv* in the future should there proved to be a strong need for it. From the CTagger launcher window, users have the option to import either *events.tsv* or *events.json* file to start tagging. 
 
 ![tagger-launcher](CTaggerLauncher.png)
